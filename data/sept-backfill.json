@@ -1,0 +1,1058 @@
+{
+  "source": "face-id-terminal",
+  "days": [
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-01",
+      "period_key": "2026-08",
+      "first_in_ms": 1788228941000,
+      "last_out_ms": 1788268129000,
+      "worked_ms": 39188000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-01",
+      "period_key": "2026-08",
+      "first_in_ms": 1788233114000,
+      "last_out_ms": 1788276028000,
+      "worked_ms": 42914000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-01",
+      "period_key": "2026-08",
+      "first_in_ms": 1788235459000,
+      "last_out_ms": 1788272206000,
+      "worked_ms": 36747000
+    },
+    {
+      "staff_key": "5603088321",
+      "staff_name": "Diyorbek Zaynitdinov",
+      "day_key": "2026-09-01",
+      "period_key": "2026-08",
+      "first_in_ms": 1788240078000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-01",
+      "period_key": "2026-08",
+      "first_in_ms": 1788240491000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-01",
+      "period_key": "2026-08",
+      "first_in_ms": 1788243383000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-01",
+      "period_key": "2026-08",
+      "first_in_ms": 1788247880000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788315189000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5603088321",
+      "staff_name": "Diyorbek Zaynitdinov",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788318108000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788318150000,
+      "last_out_ms": 1788356224000,
+      "worked_ms": 38074000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788319746000,
+      "last_out_ms": 1788357317000,
+      "worked_ms": 37571000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788323500000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788326259000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788333553000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-02",
+      "period_key": "2026-08",
+      "first_in_ms": 1788336714000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-03",
+      "period_key": "2026-09",
+      "first_in_ms": 1788401950000,
+      "last_out_ms": 1788445577000,
+      "worked_ms": 43627000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-03",
+      "period_key": "2026-09",
+      "first_in_ms": 1788405236000,
+      "last_out_ms": 1788448360000,
+      "worked_ms": 43124000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-03",
+      "period_key": "2026-09",
+      "first_in_ms": 1788405576000,
+      "last_out_ms": 1788442966000,
+      "worked_ms": 37390000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-03",
+      "period_key": "2026-09",
+      "first_in_ms": 1788411441000,
+      "last_out_ms": 1788455909000,
+      "worked_ms": 44468000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-03",
+      "period_key": "2026-09",
+      "first_in_ms": 1788412101000,
+      "last_out_ms": 1788456661000,
+      "worked_ms": 44560000
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-04",
+      "period_key": "2026-09",
+      "first_in_ms": 1788488246000,
+      "last_out_ms": 1788531671000,
+      "worked_ms": 43425000
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-04",
+      "period_key": "2026-09",
+      "first_in_ms": 1788492050000,
+      "last_out_ms": 1788527792000,
+      "worked_ms": 35742000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-04",
+      "period_key": "2026-09",
+      "first_in_ms": 1788492068000,
+      "last_out_ms": 1788536291000,
+      "worked_ms": 44223000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-04",
+      "period_key": "2026-09",
+      "first_in_ms": 1788492330000,
+      "last_out_ms": 1788531990000,
+      "worked_ms": 39660000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-04",
+      "period_key": "2026-09",
+      "first_in_ms": 1788498842000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-04",
+      "period_key": "2026-09",
+      "first_in_ms": 1788502792000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-05",
+      "period_key": "2026-09",
+      "first_in_ms": 1788573720000,
+      "last_out_ms": 1788616908000,
+      "worked_ms": 43188000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-05",
+      "period_key": "2026-09",
+      "first_in_ms": 1788577638000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-05",
+      "period_key": "2026-09",
+      "first_in_ms": 1788578398000,
+      "last_out_ms": 1788616970000,
+      "worked_ms": 38572000
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-05",
+      "period_key": "2026-09",
+      "first_in_ms": 1788579030000,
+      "last_out_ms": 1788614962000,
+      "worked_ms": 35932000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-05",
+      "period_key": "2026-09",
+      "first_in_ms": 1788581984000,
+      "last_out_ms": 1788625272000,
+      "worked_ms": 43288000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-05",
+      "period_key": "2026-09",
+      "first_in_ms": 1788583831000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-06",
+      "period_key": "2026-09",
+      "first_in_ms": 1788661631000,
+      "last_out_ms": 1788704475000,
+      "worked_ms": 42844000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-06",
+      "period_key": "2026-09",
+      "first_in_ms": 1788661972000,
+      "last_out_ms": 1788707161000,
+      "worked_ms": 45189000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-06",
+      "period_key": "2026-09",
+      "first_in_ms": 1788663565000,
+      "last_out_ms": 1788704881000,
+      "worked_ms": 41316000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-06",
+      "period_key": "2026-09",
+      "first_in_ms": 1788668361000,
+      "last_out_ms": 1788716133000,
+      "worked_ms": 47772000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-06",
+      "period_key": "2026-09",
+      "first_in_ms": 1788672083000,
+      "last_out_ms": 1788717216000,
+      "worked_ms": 45133000
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-07",
+      "period_key": "2026-09",
+      "first_in_ms": 1788748278000,
+      "last_out_ms": 1788791652000,
+      "worked_ms": 43374000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-07",
+      "period_key": "2026-09",
+      "first_in_ms": 1788748638000,
+      "last_out_ms": 1788791834000,
+      "worked_ms": 43196000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-07",
+      "period_key": "2026-09",
+      "first_in_ms": 1788749123000,
+      "last_out_ms": 1788791364000,
+      "worked_ms": 42241000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-07",
+      "period_key": "2026-09",
+      "first_in_ms": 1788754706000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-07",
+      "period_key": "2026-09",
+      "first_in_ms": 1788760290000,
+      "last_out_ms": 1788802211000,
+      "worked_ms": 41921000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-07",
+      "period_key": "2026-09",
+      "first_in_ms": 1788765217000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-08",
+      "period_key": "2026-09",
+      "first_in_ms": 1788833506000,
+      "last_out_ms": 1788877075000,
+      "worked_ms": 43569000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-08",
+      "period_key": "2026-09",
+      "first_in_ms": 1788835208000,
+      "last_out_ms": 1788878138000,
+      "worked_ms": 42930000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-08",
+      "period_key": "2026-09",
+      "first_in_ms": 1788837174000,
+      "last_out_ms": 1788874173000,
+      "worked_ms": 36999000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-08",
+      "period_key": "2026-09",
+      "first_in_ms": 1788841704000,
+      "last_out_ms": 1788885954000,
+      "worked_ms": 44250000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-08",
+      "period_key": "2026-09",
+      "first_in_ms": 1788844171000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-08",
+      "period_key": "2026-09",
+      "first_in_ms": 1788849041000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-09",
+      "period_key": "2026-09",
+      "first_in_ms": 1788919843000,
+      "last_out_ms": 1788962875000,
+      "worked_ms": 43032000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-09",
+      "period_key": "2026-09",
+      "first_in_ms": 1788922715000,
+      "last_out_ms": 1788966092000,
+      "worked_ms": 43377000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-09",
+      "period_key": "2026-09",
+      "first_in_ms": 1788924164000,
+      "last_out_ms": 1788963920000,
+      "worked_ms": 39756000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-09",
+      "period_key": "2026-09",
+      "first_in_ms": 1788928473000,
+      "last_out_ms": 1788971962000,
+      "worked_ms": 43489000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-09",
+      "period_key": "2026-09",
+      "first_in_ms": 1788932646000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-09",
+      "period_key": "2026-09",
+      "first_in_ms": 1788936679000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-11",
+      "period_key": "2026-09",
+      "first_in_ms": 1789093304000,
+      "last_out_ms": 1789136053000,
+      "worked_ms": 42749000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-11",
+      "period_key": "2026-09",
+      "first_in_ms": 1789094707000,
+      "last_out_ms": 1789140682000,
+      "worked_ms": 45975000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-11",
+      "period_key": "2026-09",
+      "first_in_ms": 1789097089000,
+      "last_out_ms": 1789136811000,
+      "worked_ms": 39722000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-11",
+      "period_key": "2026-09",
+      "first_in_ms": 1789099309000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-11",
+      "period_key": "2026-09",
+      "first_in_ms": 1789101472000,
+      "last_out_ms": 1789144060000,
+      "worked_ms": 42588000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-11",
+      "period_key": "2026-09",
+      "first_in_ms": 1789105163000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-12",
+      "period_key": "2026-09",
+      "first_in_ms": 1789182080000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-12",
+      "period_key": "2026-09",
+      "first_in_ms": 1789182494000,
+      "last_out_ms": 1789221829000,
+      "worked_ms": 39335000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-12",
+      "period_key": "2026-09",
+      "first_in_ms": 1789182526000,
+      "last_out_ms": 1789221797000,
+      "worked_ms": 39271000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-12",
+      "period_key": "2026-09",
+      "first_in_ms": 1789183689000,
+      "last_out_ms": 1789229944000,
+      "worked_ms": 46255000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-12",
+      "period_key": "2026-09",
+      "first_in_ms": 1789185267000,
+      "last_out_ms": 1789230212000,
+      "worked_ms": 44945000
+    },
+    {
+      "staff_key": "5603088321",
+      "staff_name": "Diyorbek Zaynitdinov",
+      "day_key": "2026-09-12",
+      "period_key": "2026-09",
+      "first_in_ms": 1789226884000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-13",
+      "period_key": "2026-09",
+      "first_in_ms": 1789268243000,
+      "last_out_ms": 1789308564000,
+      "worked_ms": 40321000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-13",
+      "period_key": "2026-09",
+      "first_in_ms": 1789268881000,
+      "last_out_ms": 1789311242000,
+      "worked_ms": 42361000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-13",
+      "period_key": "2026-09",
+      "first_in_ms": 1789274258000,
+      "last_out_ms": 1789319236000,
+      "worked_ms": 44978000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-13",
+      "period_key": "2026-09",
+      "first_in_ms": 1789275788000,
+      "last_out_ms": 1789318572000,
+      "worked_ms": 42784000
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-14",
+      "period_key": "2026-09",
+      "first_in_ms": 1789351002000,
+      "last_out_ms": 1789396035000,
+      "worked_ms": 45033000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-14",
+      "period_key": "2026-09",
+      "first_in_ms": 1789355559000,
+      "last_out_ms": 1789397903000,
+      "worked_ms": 42344000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-14",
+      "period_key": "2026-09",
+      "first_in_ms": 1789356495000,
+      "last_out_ms": 1789389109000,
+      "worked_ms": 32614000
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-14",
+      "period_key": "2026-09",
+      "first_in_ms": 1789357212000,
+      "last_out_ms": 1789392028000,
+      "worked_ms": 34816000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-14",
+      "period_key": "2026-09",
+      "first_in_ms": 1789357358000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-14",
+      "period_key": "2026-09",
+      "first_in_ms": 1789362762000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-15",
+      "period_key": "2026-09",
+      "first_in_ms": 1789437841000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-15",
+      "period_key": "2026-09",
+      "first_in_ms": 1789441274000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-15",
+      "period_key": "2026-09",
+      "first_in_ms": 1789442137000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-15",
+      "period_key": "2026-09",
+      "first_in_ms": 1789443709000,
+      "last_out_ms": 1789456769000,
+      "worked_ms": 13060000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-15",
+      "period_key": "2026-09",
+      "first_in_ms": 1789446501000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-15",
+      "period_key": "2026-09",
+      "first_in_ms": 1789447225000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-15",
+      "period_key": "2026-09",
+      "first_in_ms": 1789450066000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-16",
+      "period_key": "2026-09",
+      "first_in_ms": 1789524265000,
+      "last_out_ms": 1789567726000,
+      "worked_ms": 43461000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-16",
+      "period_key": "2026-09",
+      "first_in_ms": 1789528371000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-16",
+      "period_key": "2026-09",
+      "first_in_ms": 1789528381000,
+      "last_out_ms": 1789563999000,
+      "worked_ms": 35618000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-16",
+      "period_key": "2026-09",
+      "first_in_ms": 1789528900000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-16",
+      "period_key": "2026-09",
+      "first_in_ms": 1789533406000,
+      "last_out_ms": 1789566023000,
+      "worked_ms": 32617000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-16",
+      "period_key": "2026-09",
+      "first_in_ms": 1789534159000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-16",
+      "period_key": "2026-09",
+      "first_in_ms": 1789536648000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-17",
+      "period_key": "2026-09",
+      "first_in_ms": 1789611128000,
+      "last_out_ms": 1789651400000,
+      "worked_ms": 40272000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-17",
+      "period_key": "2026-09",
+      "first_in_ms": 1789614609000,
+      "last_out_ms": 1789655005000,
+      "worked_ms": 40396000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-17",
+      "period_key": "2026-09",
+      "first_in_ms": 1789614929000,
+      "last_out_ms": 1789651301000,
+      "worked_ms": 36372000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-17",
+      "period_key": "2026-09",
+      "first_in_ms": 1789615561000,
+      "last_out_ms": 1789657093000,
+      "worked_ms": 41532000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-17",
+      "period_key": "2026-09",
+      "first_in_ms": 1789626063000,
+      "last_out_ms": 1789666767000,
+      "worked_ms": 40704000
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-18",
+      "period_key": "2026-09",
+      "first_in_ms": 1789698925000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-18",
+      "period_key": "2026-09",
+      "first_in_ms": 1789703692000,
+      "last_out_ms": 1789736956000,
+      "worked_ms": 33264000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-18",
+      "period_key": "2026-09",
+      "first_in_ms": 1789703739000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-18",
+      "period_key": "2026-09",
+      "first_in_ms": 1789704254000,
+      "last_out_ms": 1789732542000,
+      "worked_ms": 28288000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-18",
+      "period_key": "2026-09",
+      "first_in_ms": 1789706155000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "1174833646",
+      "staff_name": "Dilnoza Azatova",
+      "day_key": "2026-09-18",
+      "period_key": "2026-09",
+      "first_in_ms": 1789741358000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789787192000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789787248000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789787765000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789789834000,
+      "last_out_ms": 1789824039000,
+      "worked_ms": 34205000
+    },
+    {
+      "staff_key": "6706402440",
+      "staff_name": "Shoxijaxon Ibodullaev",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789789908000,
+      "last_out_ms": 1789827886000,
+      "worked_ms": 37978000
+    },
+    {
+      "staff_key": "5732350707",
+      "staff_name": "Muslimbek Toxirov",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789796015000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "1174833646",
+      "staff_name": "Dilnoza Azatova",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789806866000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "5603088321",
+      "staff_name": "Diyorbek Zaynitdinov",
+      "day_key": "2026-09-19",
+      "period_key": "2026-09",
+      "first_in_ms": 1789807587000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "8663341753",
+      "staff_name": "Oxunjon Ravshanov",
+      "day_key": "2026-09-20",
+      "period_key": "2026-09",
+      "first_in_ms": 1789870274000,
+      "last_out_ms": 1789913379000,
+      "worked_ms": 43105000
+    },
+    {
+      "staff_key": "5465963344",
+      "staff_name": "Tolib Shernazarov",
+      "day_key": "2026-09-20",
+      "period_key": "2026-09",
+      "first_in_ms": 1789873667000,
+      "last_out_ms": 1789913531000,
+      "worked_ms": 39864000
+    },
+    {
+      "staff_key": "8440127425",
+      "staff_name": "Ziyodullo Ravshanov",
+      "day_key": "2026-09-20",
+      "period_key": "2026-09",
+      "first_in_ms": 1789873848000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6991673998",
+      "staff_name": "Yunus Sagdullaev",
+      "day_key": "2026-09-20",
+      "period_key": "2026-09",
+      "first_in_ms": 1789873917000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "6001619806",
+      "staff_name": "Tulqin Samadov",
+      "day_key": "2026-09-20",
+      "period_key": "2026-09",
+      "first_in_ms": 1789876990000,
+      "last_out_ms": 1789909846000,
+      "worked_ms": 32856000
+    },
+    {
+      "staff_key": "5603088321",
+      "staff_name": "Diyorbek Zaynitdinov",
+      "day_key": "2026-09-20",
+      "period_key": "2026-09",
+      "first_in_ms": 1789877686000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    },
+    {
+      "staff_key": "1174833646",
+      "staff_name": "Dilnoza Azatova",
+      "day_key": "2026-09-20",
+      "period_key": "2026-09",
+      "first_in_ms": 1789891322000,
+      "last_out_ms": null,
+      "worked_ms": 0
+    }
+  ]
+}

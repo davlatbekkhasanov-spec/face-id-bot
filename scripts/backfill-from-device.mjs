@@ -39,6 +39,7 @@ const toKey = arg("--to") || fromKey;
 const staffFilter = arg("--staff");
 const outFile = arg("--out");
 const dryRun = process.argv.includes("--dry-run");
+const force = process.argv.includes("--force");
 
 if (!fromKey || !toKey) {
   console.error("Ishlatish: node scripts/backfill-from-device.mjs --from YYYY-MM-DD --to YYYY-MM-DD");
@@ -70,6 +71,7 @@ try {
     employees,
     staffFilter,
     dryRun,
+    force,
   });
   console.log(`\nTayyor: ${result.imported} kunlik yozuv (${result.daysOk}/${result.days} kun)`);
 

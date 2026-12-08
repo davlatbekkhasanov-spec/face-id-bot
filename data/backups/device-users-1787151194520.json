@@ -1,0 +1,427 @@
+{
+  "ip": "192.168.110.216",
+  "savedAt": "2026-08-19T14:53:14.521Z",
+  "users": [
+    {
+      "employeeNo": "5412958249",
+      "name": "RAVSHANOV OXUNJON",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    {
+      "employeeNo": "8547365654",
+      "name": "RUZIBOEV SINDOR",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    {
+      "employeeNo": "6931958983",
+      "name": "MUSTAFOEV ABDULLO",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    {
+      "employeeNo": "6991673998",
+      "name": "SAGDULLAEV YUNUS",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    {
+      "employeeNo": "6001619806",
+      "name": "SAMADOV TULQIN",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ],
+      "faceURL": "http://192.168.110.216/LOCALS/pic/enrlFace/0/0000000007.jpg@WEB000000000007"
+    },
+    {
+      "employeeNo": "5732350707",
+      "name": "TOXIROV MUSLIMBEK",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    {
+      "employeeNo": "8440127425",
+      "name": "RAVSHANOV ZIYODULLO",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    {
+      "employeeNo": "5465963344",
+      "name": "SHERNAZAROV TOLIB",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-01-01T00:00:00",
+        "endTime": "2036-12-31T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 0,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    {
+      "employeeNo": "2",
+      "name": "UMAROV ELBEK",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-08-02T00:00:00",
+        "endTime": "2036-08-01T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 1,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ],
+      "faceURL": "http://192.168.110.216/LOCALS/pic/enrlFace/0/0000000002.jpg@WEB000000000008"
+    },
+    {
+      "employeeNo": "1",
+      "name": "IBODULLAYEV SHOXIJAXON",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-08-02T00:00:00",
+        "endTime": "2036-08-01T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 0,
+      "numOfFace": 1,
+      "groupId": 1,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ],
+      "faceURL": "http://192.168.110.216/LOCALS/pic/enrlFace/0/0000000001.jpg@WEB000000000009"
+    },
+    {
+      "employeeNo": "4",
+      "name": "SAMADOV TULQIN",
+      "userType": "normal",
+      "onlyVerify": false,
+      "closeDelayEnabled": false,
+      "Valid": {
+        "enable": true,
+        "beginTime": "2026-08-14T00:00:00",
+        "endTime": "2036-08-13T23:59:59",
+        "timeType": "local"
+      },
+      "belongGroup": "",
+      "password": "",
+      "doorRight": "1",
+      "RightPlan": [
+        {
+          "doorNo": 1,
+          "planTemplateNo": "1"
+        }
+      ],
+      "maxOpenDoorTime": 0,
+      "openDoorTime": 0,
+      "roomNumber": 0,
+      "floorNumber": 0,
+      "localUIRight": false,
+      "gender": "unknown",
+      "numOfCard": 0,
+      "numOfFP": 1,
+      "numOfFace": 0,
+      "groupId": 1,
+      "localAtndPlanTemplateId": 0,
+      "PersonInfoExtends": [
+        {
+          "value": ""
+        }
+      ]
+    }
+  ]
+}

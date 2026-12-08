@@ -12,57 +12,65 @@
       "attendanceGroupId": "-5351426801",
       "monthlySalary": 8000000
     },
-    "6706402440": {
+    "8922128075": {
       "firstName": "Shoxijaxon",
       "lastName": "Ibodullaev",
       "deviceName": "IBODULLAEV SHOXIJAXON",
-      "telegramId": 6706402440,
+      "telegramId": 8922128075,
       "faceRegistered": true,
-      "photoFile": "faces/6706402440.jpg",
-      "shiftStart": "09:00",
-      "shiftHours": 12,
+      "photoFile": "faces/8922128075.jpg",
+      "legacyStaffKeys": ["6706402440", "924612402", "7844168817"],
+      "shiftStart": "08:00",
+      "shiftHours": 10,
       "monthlySalary": 3300000
     },
-    "5412958249": {
+    "8663341753": {
       "firstName": "Oxunjon",
       "lastName": "Ravshanov",
       "deviceName": "RAVSHANOV OXUNJON",
-      "telegramId": 5412958249,
+      "telegramId": 8663341753,
       "faceRegistered": true,
-      "photoFile": "faces/5412958249.jpg",
+      "photoFile": "faces/8663341753.jpg",
+      "legacyStaffKeys": ["5412958249"],
       "shiftStart": "07:30",
       "shiftHours": 12,
       "monthlySalary": 5700000
     },
-    "8547365654": {
-      "firstName": "Sindor",
-      "lastName": "Ruziboev",
-      "deviceName": "RUZIBOEV SINDOR",
-      "telegramId": 8547365654,
+    "1174833646": {
+      "firstName": "Dilnoza",
+      "lastName": "Azatova",
+      "deviceName": "AZATOVA DILNOZA",
+      "telegramId": 1174833646,
       "faceRegistered": true,
-      "photoFile": "faces/8547365654.jpg",
+      "photoFile": "faces/1174833646.jpg",
+      "legacyStaffKeys": ["8547365654"],
+      "attendanceGroupIds": ["-1001877019294", "-5351426801"],
+      "shiftStart": "14:00",
+      "shiftHours": 8,
+      "monthlySalary": 4800000
+    },
+    "6510829704": {
+      "firstName": "Davrbek",
+      "lastName": "Davronov",
+      "deviceName": "DAVRONOV DAVRBEK",
+      "telegramId": 6510829704,
+      "faceRegistered": false,
+      "photoFile": "faces/6510829704.jpg",
+      "legacyStaffKeys": ["6931958983", "5603088321"],
+      "legacyDeviceNames": ["MUSTAFOEV ABDULLO"],
       "shiftStart": "09:00",
       "shiftHours": 12,
       "monthlySalary": 4800000
     },
-    "6931958983": {
-      "firstName": "Abdullo",
-      "lastName": "Mustafoev",
-      "deviceName": "MUSTAFOEV ABDULLO",
-      "telegramId": 6931958983,
-      "faceRegistered": true,
-      "photoFile": "faces/6931958983.jpg",
-      "shiftStart": "09:00",
-      "shiftHours": 12,
-      "monthlySalary": 4800000
-    },
-    "6991673998": {
-      "firstName": "Yunus",
-      "lastName": "Sagdullaev",
-      "deviceName": "SAGDULLAEV YUNUS",
-      "telegramId": 6991673998,
-      "faceRegistered": true,
-      "photoFile": "faces/6991673998.jpg",
+    "2053863653": {
+      "firstName": "Shuxrat",
+      "lastName": "Shodiboev",
+      "deviceName": "SHODIBOEV SHUXRAT",
+      "telegramId": 2053863653,
+      "faceRegistered": false,
+      "photoFile": "faces/2053863653.jpg",
+      "legacyStaffKeys": ["6991673998"],
+      "legacyDeviceNames": ["SAGDULLAEV YUNUS"],
       "shiftStart": "07:30",
       "shiftHours": 12,
       "monthlySalary": 6700000
@@ -78,15 +86,17 @@
       "shiftHours": 12,
       "monthlySalary": 5000000
     },
-    "6001619806": {
-      "firstName": "Tulqin",
-      "lastName": "Samadov",
-      "deviceName": "SAMADOV TULQIN",
-      "telegramId": 6001619806,
+    "1800401851": {
+      "firstName": "Daurbek",
+      "lastName": "Anvarov",
+      "deviceName": "ANVAROV DAURBEK",
+      "telegramId": 1800401851,
       "faceRegistered": true,
-      "photoFile": "faces/6001619806.jpg",
+      "photoFile": "faces/1800401851.jpg",
+      "legacyStaffKeys": ["6001619806"],
+      "legacyDeviceNames": ["SAMADOV TULQIN", "SAMADOV TO'LQIN"],
       "shiftStart": "07:30",
-      "shiftHours": 12,
+      "shiftHours": 11,
       "monthlySalary": 5700000
     },
     "5732350707": {
@@ -96,8 +106,9 @@
       "telegramId": 5732350707,
       "faceRegistered": true,
       "photoFile": "faces/5732350707.jpg",
-      "shiftStart": "10:00",
-      "shiftHours": 12,
+      "shiftStart": "08:00",
+      "shiftEnd": "22:00",
+      "shiftHours": 11,
       "monthlySalary": 5500000
     },
     "8440127425": {
@@ -111,14 +122,16 @@
       "shiftHours": 12,
       "monthlySalary": 5300000
     },
-    "7987730795": {
-      "firstName": "Pulat",
-      "lastName": "Rajabboev",
-      "deviceName": "RAJABBOEV PULAT",
-      "telegramId": 7987730795,
-      "faceRegistered": true,
-      "photoFile": "faces/7987730795.jpg",
-      "shiftStart": "09:00",
+    "2051507685": {
+      "firstName": "Asadbek",
+      "lastName": "Rajabov",
+      "deviceName": "RAJABOV ASADBEK",
+      "telegramId": 2051507685,
+      "faceRegistered": false,
+      "photoFile": "faces/2051507685.jpg",
+      "legacyStaffKeys": ["7987730795", "2", "7703650930"],
+      "legacyDeviceNames": ["RAJABBOEV PULAT", "UMAROV ELBEK"],
+      "shiftStart": "08:00",
       "shiftHours": 12,
       "monthlySalary": 5300000
     }
