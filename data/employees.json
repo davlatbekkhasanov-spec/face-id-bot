@@ -62,6 +62,17 @@
       "shiftHours": 12,
       "monthlySalary": 4800000
     },
+    "6991673998": {
+      "firstName": "Yunus",
+      "lastName": "Sagdullaev",
+      "deviceName": "SAGDULLAEV YUNUS",
+      "telegramId": 6991673998,
+      "faceRegistered": true,
+      "photoFile": "faces/6991673998.jpg",
+      "shiftStart": "07:30",
+      "shiftHours": 12,
+      "monthlySalary": 6700000
+    },
     "2053863653": {
       "firstName": "Shuxrat",
       "lastName": "Shodiboev",
@@ -69,8 +80,6 @@
       "telegramId": 2053863653,
       "faceRegistered": false,
       "photoFile": "faces/2053863653.jpg",
-      "legacyStaffKeys": ["6991673998"],
-      "legacyDeviceNames": ["SAGDULLAEV YUNUS"],
       "shiftStart": "07:30",
       "shiftHours": 12,
       "monthlySalary": 6700000
