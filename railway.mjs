@@ -37,6 +37,7 @@ import { recalculateShiftMetricsInRange } from "./lib/timesheet-metrics.mjs";
 import { periodDayKeys, periodKey } from "./lib/period.mjs";
 import { getDb } from "./lib/db.mjs";
 import { logBalanceAudit } from "./lib/balance-audit.mjs";
+import { handleDeviceSyncHttp } from "./lib/device-sync-http.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const envPath = path.join(__dirname, ".env");
@@ -281,7 +282,7 @@ const ctx = {
   adminIds: parseAdminIds(),
 };
 
-const APP_VERSION = "1.16.17";
+const APP_VERSION = "1.16.18";
 
 async function runStartupRestores() {
   try {
@@ -385,6 +386,31 @@ async function handleHttpRequest(req, res) {
       res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
       res.end(["=== HODIMLAR SMENASI (12 soat) ===", ...lines].join("\n"));
       return;
+    }
+    const pathOnly = (req.url || "").split("?")[0];
+    if (req.method === "POST" && pathOnly === "/api/device-sync/complete") {
+      const raw = await readRequestBody(req);
+      if (raw === null) {
+        if (!res.writableEnded) {
+          res.writeHead(499);
+          res.end();
+        }
+        return;
+      }
+      const handled = await handleDeviceSyncHttp(req, res, {
+        dataDir: DATA_DIR,
+        employees,
+        rawBody: raw,
+      });
+      if (handled) return;
+    }
+    if (req.method === "GET" && pathOnly.startsWith("/api/device-sync/")) {
+      const handled = await handleDeviceSyncHttp(req, res, {
+        dataDir: DATA_DIR,
+        employees,
+        rawBody: null,
+      });
+      if (handled) return;
     }
     if (req.method === "POST" && req.url === WEBHOOK_PATH) {
       const raw = await readRequestBody(req);
