@@ -80,7 +80,7 @@
       "telegramId": 2053863653,
       "faceRegistered": true,
       "photoFile": "faces/2053863653.jpg",
-      "shiftStart": "07:30",
+      "shiftStart": "09:00",
       "shiftHours": 12,
       "monthlySalary": 6700000
     },
@@ -140,7 +140,7 @@
       "photoFile": "faces/2051507685.jpg",
       "legacyStaffKeys": ["7987730795", "2", "7703650930"],
       "legacyDeviceNames": ["RAJABBOEV PULAT", "UMAROV ELBEK"],
-      "shiftStart": "08:00",
+      "shiftStart": "09:00",
       "shiftHours": 12,
       "monthlySalary": 5300000
     }
