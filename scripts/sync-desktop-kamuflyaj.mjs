@@ -14,7 +14,7 @@ const STORE_ID = "bc-021aa541-9498-4a72-ac86-eac489c974c0";
 const MAP = [
   { desktopName: "Даврбек.jpg", storeName: "davrbek.jpg", key: "6510829704", legacy: ["6931958983", "5603088321"] },
   { desktopName: "Асадбек.jpg", storeName: "asadbek.jpg", key: "2051507685", legacy: ["7987730795", "7703650930", "2"] },
-  { desktopName: "Шухрат.jpg", storeName: "shuxrat.jpg", key: "2053863653", legacy: ["6991673998"] },
+  { desktopName: "Шухрат.jpg", storeName: "shuxrat.jpg", key: "2053863653", legacy: [] },
 ];
 
 function sha8(buf) {
