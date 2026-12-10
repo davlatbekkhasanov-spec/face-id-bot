@@ -1,4 +1,5 @@
 {
+  "adminStaffExclude": ["1800401851"],
   "staff": {
     "1": {
       "firstName": "Davlatbek",

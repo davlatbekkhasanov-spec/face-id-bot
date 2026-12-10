@@ -133,6 +133,11 @@ function mergeBundledEmployees() {
   }
   dest.staff = next;
   delete dest.adminStaffPicker;
+  if (Array.isArray(src.adminStaffExclude) && src.adminStaffExclude.length) {
+    dest.adminStaffExclude = src.adminStaffExclude.map(String);
+  } else {
+    delete dest.adminStaffExclude;
+  }
   fs.writeFileSync(destEmp, JSON.stringify(dest, null, 2));
 }
 
@@ -283,7 +288,7 @@ const ctx = {
   adminIds: parseAdminIds(),
 };
 
-const APP_VERSION = "1.16.27";
+const APP_VERSION = "1.16.28";
 
 async function runStartupRestores() {
   try {
