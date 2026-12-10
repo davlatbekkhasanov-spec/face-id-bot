@@ -78,7 +78,7 @@
       "lastName": "Shodiboev",
       "deviceName": "SHODIBOEV SHUXRAT",
       "telegramId": 2053863653,
-      "faceRegistered": false,
+      "faceRegistered": true,
       "photoFile": "faces/2053863653.jpg",
       "shiftStart": "07:30",
       "shiftHours": 12,
