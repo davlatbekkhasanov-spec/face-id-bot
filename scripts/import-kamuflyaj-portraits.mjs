@@ -1,19 +1,37 @@
 /**
- * Desktop kamuflyaj fotolarini Shoxijaxon kabi normalizePortrait (800×920) ga keltiradi.
+ * Project store kamuflyaj-portraits → assets/faces (normalizePortrait 800×920, Shoxijaxon peer).
  * Usage: node scripts/import-kamuflyaj-portraits.mjs
  */
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import os from "os";
 import { normalizePortrait } from "../lib/portrait.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const desktop = path.join(process.env.USERPROFILE || "", "Desktop");
+const STORE_ID = "bc-021aa541-9498-4a72-ac86-eac489c974c0";
+
+function storePortraitDir() {
+  if (process.env.KAMUFLYAJ_PORTRAITS_DIR?.trim()) {
+    return process.env.KAMUFLYAJ_PORTRAITS_DIR.trim();
+  }
+  const rel = path.join("stores", STORE_ID, "media", "kamuflyaj-portraits");
+  for (const base of [
+    path.join(os.homedir(), ".cursor"),
+    path.join(os.homedir(), "cursor"),
+  ]) {
+    const p = path.join(base, rel);
+    if (fs.existsSync(p)) return p;
+  }
+  return path.join(os.homedir(), ".cursor", rel);
+}
+
+const portraitDir = storePortraitDir();
 
 const STAFF = [
-  { key: "6510829704", name: "Davrbek", src: path.join(desktop, "Даврбек.jpg") },
-  { key: "2051507685", name: "Asadbek", src: path.join(desktop, "Асадбек.jpg") },
-  { key: "2053863653", name: "Shuxrat", src: path.join(desktop, "Шухрат.jpg") },
+  { key: "6510829704", name: "Davrbek", src: path.join(portraitDir, "davrbek.jpg") },
+  { key: "2051507685", name: "Asadbek", src: path.join(portraitDir, "asadbek.jpg") },
+  { key: "2053863653", name: "Shuxrat", src: path.join(portraitDir, "shuxrat.jpg") },
 ];
 
 const assetsFaces = path.join(root, "assets", "faces");
@@ -37,4 +55,6 @@ for (const { key, name, src } of STAFF) {
   results.push({ key, name, ok: true, src, destAssets, width: meta.width, height: meta.height });
 }
 
-console.log(JSON.stringify({ peerReference: "8922128075", results }, null, 2));
+console.log(
+  JSON.stringify({ peerReference: "8922128075", portraitDir, results }, null, 2)
+);

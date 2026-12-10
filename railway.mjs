@@ -282,7 +282,7 @@ const ctx = {
   adminIds: parseAdminIds(),
 };
 
-const APP_VERSION = "1.16.20";
+const APP_VERSION = "1.16.21";
 
 async function runStartupRestores() {
   try {
