@@ -132,9 +132,7 @@ function mergeBundledEmployees() {
     if (next[newKey] && next[oldKey]) delete next[oldKey];
   }
   dest.staff = next;
-  if (Array.isArray(src.adminStaffPicker) && src.adminStaffPicker.length) {
-    dest.adminStaffPicker = src.adminStaffPicker.map(String);
-  }
+  delete dest.adminStaffPicker;
   fs.writeFileSync(destEmp, JSON.stringify(dest, null, 2));
 }
 
@@ -285,7 +283,7 @@ const ctx = {
   adminIds: parseAdminIds(),
 };
 
-const APP_VERSION = "1.16.26";
+const APP_VERSION = "1.16.27";
 
 async function runStartupRestores() {
   try {
